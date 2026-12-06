@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-05T08:47:46.881Z",
+  "generatedAt": "2026-12-06T08:33:33.120Z",
   "scope": "all",
   "lookbackDays": 30,
   "items": [
     {
       "rank": 1,
+      "title": "ai-research-skills",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于做资料检索、信息汇总和研究简报。",
+      "reason": "主题/能力命中：agent、workflow、research、writing；skill 信号：skill.md；GitHub 726 stars；近期有更新",
+      "url": "https://github.com/WenyuChiou/ai-research-skills",
+      "repository": "WenyuChiou/ai-research-skills",
+      "stars": 726,
+      "forks": 52,
+      "updatedAt": "2026-12-06T06:50:58Z",
+      "score": 143
+    },
+    {
+      "rank": 2,
+      "title": "find-my-skill",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、agent、github、security；skill 信号：skill.md、agent skill、mcp；近期有更新；近期新建仓库",
+      "url": "https://github.com/oguzhan-yildirim/find-my-skill",
+      "repository": "oguzhan-yildirim/find-my-skill",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-06T07:12:58Z",
+      "score": 131
+    },
+    {
+      "rank": 3,
       "title": "a-mail",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 Python 脚本、数据处理或自动化任务。",
       "reason": "主题/能力命中：mcp、agent、python；skill 信号：skill.md、mcp；GitHub 3 stars；近期有更新；近期新建仓库",
@@ -12,47 +36,35 @@
       "repository": "kelnishi/a-mail",
       "stars": 3,
       "forks": 1,
-      "updatedAt": "2026-12-05T08:46:34Z",
+      "updatedAt": "2026-12-06T08:25:17Z",
       "score": 129
     },
     {
-      "rank": 2,
-      "title": "miragea-voiceover-skills",
-      "summary": "miragea voiceover skills 可能是设计相关 MCP/工具集成，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：mcp、agent；skill 信号：skill.md、agent skill、mcp；近期有更新；近期新建仓库",
-      "url": "https://github.com/yanghhu/miragea-voiceover-skills",
-      "repository": "yanghhu/miragea-voiceover-skills",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-05T06:02:20Z",
-      "score": 120.5
-    },
-    {
-      "rank": 3,
-      "title": "skills",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 Python 脚本、数据处理或自动化任务。",
-      "reason": "主题/能力命中：agent、automation、workflow、python；skill 信号：skill.md；GitHub 10 stars；近期有更新",
-      "url": "https://github.com/ellmos-ai/skills",
-      "repository": "ellmos-ai/skills",
-      "stars": 10,
-      "forks": 0,
-      "updatedAt": "2026-12-05T06:31:24Z",
-      "score": 115.3
-    },
-    {
       "rank": 4,
-      "title": "skill-vault",
-      "summary": "skill vault 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill、prompt；GitHub 6 stars；近期有更新",
-      "url": "https://github.com/Spoon94/skill-vault",
-      "repository": "Spoon94/skill-vault",
-      "stars": 6,
-      "forks": 1,
-      "updatedAt": "2026-12-05T08:43:31Z",
-      "score": 114.2
+      "title": "awesome-copilot-cowork-skills",
+      "summary": "awesome copilot cowork skills 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
+      "reason": "主题/能力命中：agent、automation、workflow；skill 信号：skill.md；GitHub 55 stars；近期有更新",
+      "url": "https://github.com/kesslernity/awesome-copilot-cowork-skills",
+      "repository": "kesslernity/awesome-copilot-cowork-skills",
+      "stars": 55,
+      "forks": 9,
+      "updatedAt": "2026-12-06T07:00:03Z",
+      "score": 128.4
     },
     {
       "rank": 5,
+      "title": "zeroshot-skills",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
+      "reason": "主题/能力命中：mcp、agent、writing；skill 信号：skill.md、agent skill、mcp；近期有更新；近期新建仓库",
+      "url": "https://github.com/MikeClintonAI/zeroshot-skills",
+      "repository": "MikeClintonAI/zeroshot-skills",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-06T08:29:45Z",
+      "score": 128
+    },
+    {
+      "rank": 6,
       "title": "dabaige-skills",
       "summary": "dabaige skills 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
       "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill；GitHub 1 stars；近期有更新",
@@ -60,20 +72,8 @@
       "repository": "dabaige53/dabaige-skills",
       "stars": 1,
       "forks": 2,
-      "updatedAt": "2026-12-05T06:26:35Z",
+      "updatedAt": "2026-12-06T06:12:19Z",
       "score": 114.2
-    },
-    {
-      "rank": 6,
-      "title": "agent-skills-wiki",
-      "summary": "agent skills wiki 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill；GitHub 2 stars；近期有更新",
-      "url": "https://github.com/hqzhon/agent-skills-wiki",
-      "repository": "hqzhon/agent-skills-wiki",
-      "stars": 2,
-      "forks": 0,
-      "updatedAt": "2026-12-05T05:51:48Z",
-      "score": 113.3
     },
     {
       "rank": 7,
@@ -84,23 +84,35 @@
       "repository": "rodney-hu/skills",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-05T07:23:11Z",
+      "updatedAt": "2026-12-06T08:27:18Z",
       "score": 113
     },
     {
       "rank": 8,
-      "title": "helpers-agent",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于沉淀品牌视觉、语气、素材和设计规范。",
-      "reason": "主题/能力命中：mcp、agent；skill 信号：skill.md、mcp；近期有更新；近期新建仓库",
-      "url": "https://github.com/kaizen-brands/helpers-agent",
-      "repository": "kaizen-brands/helpers-agent",
+      "title": "redaksional",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于辅助界面、体验、布局和视觉细节设计。",
+      "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill；近期有更新；近期新建仓库",
+      "url": "https://github.com/yusabdul/redaksional",
+      "repository": "yusabdul/redaksional",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-05T06:31:34Z",
+      "updatedAt": "2026-12-06T08:17:50Z",
       "score": 113
     },
     {
       "rank": 9,
+      "title": "skillbridge",
+      "summary": "skillbridge 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
+      "reason": "主题/能力命中：agent；skill 信号：skill.md；GitHub 6 stars；近期有更新；近期新建仓库",
+      "url": "https://github.com/Leeli0324/skillbridge",
+      "repository": "Leeli0324/skillbridge",
+      "stars": 6,
+      "forks": 1,
+      "updatedAt": "2026-12-06T08:33:24Z",
+      "score": 108.7
+    },
+    {
+      "rank": 10,
       "title": "agent-skills-hub",
       "summary": "agent skills hub 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
       "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill；近期有更新",
@@ -108,20 +120,8 @@
       "repository": "H190K/agent-skills-hub",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-05T07:15:22Z",
+      "updatedAt": "2026-12-06T07:10:01Z",
       "score": 107
-    },
-    {
-      "rank": 10,
-      "title": "Major-AI-Skills",
-      "summary": "Major AI Skills 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：agent；skill 信号：skill.md、prompt；GitHub 6 stars；近期有更新",
-      "url": "https://github.com/alivirgo/Major-AI-Skills",
-      "repository": "alivirgo/Major-AI-Skills",
-      "stars": 6,
-      "forks": 1,
-      "updatedAt": "2026-12-05T07:44:17Z",
-      "score": 103
     }
   ]
 }
