@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:28:17.431Z",
+  "generatedAt": "2026-12-08T11:39:58.100Z",
   "scope": "all",
   "lookbackDays": 30,
   "items": [
@@ -8,11 +8,11 @@
       "title": "Skylos",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：mcp、agent、workflow、github；skill 信号：skill.md、codex skill、mcp；GitHub 962 stars；近期有更新",
-      "url": "https://github.com/duriantaco/skylos/blob/bff3152d0638f153d2931d727d80a719bdefd611/.agents/skills/skylos/SKILL.md",
+      "url": "https://github.com/duriantaco/skylos/blob/d08c8184ae3e7fe0c9f8b6cbf20cd5aa0698a1db/.agents/skills/skylos/SKILL.md",
       "repository": "duriantaco/skylos",
       "stars": 962,
-      "forks": 76,
-      "updatedAt": "2026-12-07T02:14:22Z",
+      "forks": 75,
+      "updatedAt": "2026-12-08T09:59:41Z",
       "score": 186
     },
     {
@@ -23,36 +23,84 @@
       "url": "https://github.com/grate-devs/grate/blob/1d3110d4e9bfff28a7bc9de17ab85ba6e61ef157/docs/AgentSkill.md",
       "repository": "grate-devs/grate",
       "stars": 307,
-      "forks": 60,
-      "updatedAt": "2026-12-01T13:06:48Z",
-      "score": 181.9
+      "forks": 61,
+      "updatedAt": "2026-12-07T22:58:25Z",
+      "score": 185.9
     },
     {
       "rank": 3,
-      "title": "guide (any-tdf/any-tdf)",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：agent、github、javascript、api；skill 信号：skill.md、codex skill、agent skill；GitHub 777 stars；近期有更新",
-      "url": "https://github.com/any-tdf/any-tdf/blob/c473ca22f47c2101affa4a31feacd1319550a9b7/content/vtdf/guide/skill.md",
-      "repository": "any-tdf/any-tdf",
-      "stars": 777,
-      "forks": 44,
-      "updatedAt": "2026-11-30T11:36:53Z",
-      "score": 181
+      "title": "tirith — Terminal Security for Developer Environments",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于自动浏览网页、检查页面状态或执行浏览器操作。",
+      "reason": "主题/能力命中：mcp、agent、workflow、browser；skill 信号：skill.md、mcp、prompt；GitHub 2791 stars；近期有更新",
+      "url": "https://github.com/sheeki03/tirith/blob/65c06f8024bf80feb2bbcea3a8f5b25927e64b28/SKILL.md",
+      "repository": "sheeki03/tirith",
+      "stars": 2791,
+      "forks": 105,
+      "updatedAt": "2026-12-08T04:28:35Z",
+      "score": 184.8
     },
     {
       "rank": 4,
+      "title": "guide (any-tdf/any-tdf)",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：agent、github、javascript、api；skill 信号：skill.md、codex skill、agent skill；GitHub 777 stars；近期有更新",
+      "url": "https://github.com/any-tdf/any-tdf/blob/2387d8e1690bfb4d4945ac61c2ad299de89bc552/content/vtdf/guide/skill.md",
+      "repository": "any-tdf/any-tdf",
+      "stars": 777,
+      "forks": 44,
+      "updatedAt": "2026-12-07T11:34:57Z",
+      "score": 181
+    },
+    {
+      "rank": 5,
       "title": "Vexor",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：mcp、agent、workflow、github；skill 信号：skill.md、codex skill、mcp；GitHub 182 stars；近期有更新",
+      "reason": "主题/能力命中：mcp、agent、workflow、github；skill 信号：skill.md、codex skill、mcp；GitHub 183 stars；近期有更新",
       "url": "https://github.com/diegosouzapw/awesome-omni-skills/blob/f9bd76d442734601fb9dd08f0ebd1cce61041002/skills/vexor/SKILL.md",
       "repository": "diegosouzapw/awesome-omni-skills",
-      "stars": 182,
+      "stars": 183,
       "forks": 42,
       "updatedAt": "2026-12-01T18:54:08Z",
       "score": 180.9
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Butterbase",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、agent、github、notion；skill 信号：skill.md、mcp；GitHub 3034 stars；近期有更新",
+      "url": "https://github.com/butterbase-ai/butterbase/blob/50da52282db08b270cf1cf9ac5fb4d2ee061aea4/SKILL.md",
+      "repository": "butterbase-ai/butterbase",
+      "stars": 3034,
+      "forks": 169,
+      "updatedAt": "2026-11-30T03:34:21Z",
+      "score": 169.5
+    },
+    {
+      "rank": 7,
+      "title": "DNA Memory — verified, local-first memory",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于检查安全风险、权限配置或代码安全问题。",
+      "reason": "主题/能力命中：mcp、agent、workflow、security；skill 信号：skill.md、mcp；GitHub 103 stars；近期有更新",
+      "url": "https://github.com/AIPMAndy/dna-memory/blob/5f9d60937d366f40655dbab0ca33fbc739cf62de/SKILL.md",
+      "repository": "AIPMAndy/dna-memory",
+      "stars": 103,
+      "forks": 22,
+      "updatedAt": "2026-12-01T17:55:07Z",
+      "score": 168.3
+    },
+    {
+      "rank": 8,
+      "title": "ecom-details-image Skill",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
+      "reason": "主题/能力命中：agent、writing、python、api；skill 信号：skill.md、prompt；GitHub 2032 stars；近期有更新",
+      "url": "https://github.com/liangdabiao/ecom-details-image/blob/fb502cca8d7bf06b8dd110be505986a24d4ebf0d/SKILL.md",
+      "repository": "liangdabiao/ecom-details-image",
+      "stars": 2032,
+      "forks": 268,
+      "updatedAt": "2026-11-27T00:15:10Z",
+      "score": 165.8
+    },
+    {
+      "rank": 9,
       "title": "/ad-skill",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：agent、github、writing、docs；skill 信号：skill.md、codex skill；GitHub 287 stars",
@@ -64,64 +112,16 @@
       "score": 163.2
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Vexor",
       "summary": "这是一个偏 Codex skill 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：github、testing；skill 信号：skill.md、codex skill；GitHub 94 stars；近期有更新",
-      "url": "https://github.com/FrancoStino/opencode-skills-collection/blob/43b5f9ca4fbc11a58861727f51a75faeebd45879/bundled-skills/vexor/SKILL.md",
+      "url": "https://github.com/FrancoStino/opencode-skills-collection/blob/d7546fbdc8e43a8a83eae53a8b6f4517a297f54c/bundled-skills/vexor/SKILL.md",
       "repository": "FrancoStino/opencode-skills-collection",
       "stars": 94,
       "forks": 13,
-      "updatedAt": "2026-12-07T04:56:42Z",
+      "updatedAt": "2026-12-08T08:52:39Z",
       "score": 161.4
-    },
-    {
-      "rank": 7,
-      "title": "Codex Skill Guide",
-      "summary": "这是一个偏 Codex skill 的 skill，主要用于辅助界面、体验、布局和视觉细节设计。",
-      "reason": "skill 信号：skill.md、codex skill、prompt；GitHub 56 stars；近期有更新",
-      "url": "https://github.com/ekino/docker-buildbox/blob/94178445ad40121e5af04cccba1af6ecd57c623c/reviewtools/skills/codex/SKILL.md",
-      "repository": "ekino/docker-buildbox",
-      "stars": 56,
-      "forks": 63,
-      "updatedAt": "2026-12-06T18:08:08Z",
-      "score": 161.3
-    },
-    {
-      "rank": 8,
-      "title": "pm-claude-skills",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于自动浏览网页、检查页面状态或执行浏览器操作。",
-      "reason": "主题/能力命中：mcp、agent、browser；skill 信号：agent skill、mcp、prompt；GitHub 1650 stars；近期有更新",
-      "url": "https://github.com/mohitagw15856/pm-claude-skills",
-      "repository": "mohitagw15856/pm-claude-skills",
-      "stars": 1650,
-      "forks": 304,
-      "updatedAt": "2026-12-07T09:20:35Z",
-      "score": 135.8
-    },
-    {
-      "rank": 9,
-      "title": "skills",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于对接 API、整理接口调用或生成集成脚本。",
-      "reason": "主题/能力命中：agent、api；skill 信号：skill.md、agent skill；GitHub 184 stars；近期有更新",
-      "url": "https://github.com/veniceai/skills",
-      "repository": "veniceai/skills",
-      "stars": 184,
-      "forks": 1,
-      "updatedAt": "2026-12-07T08:08:13Z",
-      "score": 134.5
-    },
-    {
-      "rank": 10,
-      "title": "skillshield-action",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：mcp、agent、github、security；skill 信号：skill.md、agent skill、mcp；近期有更新；近期新建仓库",
-      "url": "https://github.com/axionaut/skillshield-action",
-      "repository": "axionaut/skillshield-action",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-07T09:21:48Z",
-      "score": 131
     }
   ]
 }
