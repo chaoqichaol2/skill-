@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-26T06:59:43.018Z",
+  "generatedAt": "2026-12-27T06:52:18.855Z",
   "scope": "all",
   "lookbackDays": 30,
   "items": [
     {
       "rank": 1,
+      "title": "Butterbase",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、agent、github、notion；skill 信号：skill.md、mcp；GitHub 2706 stars；近期有更新",
+      "url": "https://github.com/butterbase-ai/butterbase/blob/0fe811b8d4acf495f34adc642f867f5441290a91/SKILL.md",
+      "repository": "butterbase-ai/butterbase",
+      "stars": 2706,
+      "forks": 162,
+      "updatedAt": "2026-12-27T05:32:37Z",
+      "score": 178.5
+    },
+    {
+      "rank": 2,
       "title": "天命 · 长篇小说协同创作系统",
       "summary": "这是一个偏 Codex skill 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
       "reason": "主题/能力命中：writing、security、python、api；skill 信号：skill.md、claude skill、prompt；GitHub 166 stars；近期有更新",
@@ -14,18 +26,6 @@
       "forks": 38,
       "updatedAt": "2026-12-21T12:11:37Z",
       "score": 173.4
-    },
-    {
-      "rank": 2,
-      "title": "Butterbase",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：mcp、agent、github、notion；skill 信号：skill.md、mcp；GitHub 2706 stars；近期有更新",
-      "url": "https://github.com/butterbase-ai/butterbase/blob/0fe811b8d4acf495f34adc642f867f5441290a91/SKILL.md",
-      "repository": "butterbase-ai/butterbase",
-      "stars": 2706,
-      "forks": 162,
-      "updatedAt": "2026-12-18T00:11:27Z",
-      "score": 169.5
     },
     {
       "rank": 3,
@@ -44,39 +44,27 @@
       "title": "安装与维护 Mimi Remote",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：agent、github、testing、security；skill 信号：skill.md；GitHub 121 stars；近期有更新",
-      "url": "https://github.com/gaixianggeng/mimi-remote/blob/9c7e5d7deddda3ef9601199657341900ba10f1e1/SKILL.md",
+      "url": "https://github.com/gaixianggeng/mimi-remote/blob/4f2294016f85abd2d8a207bf382756ecb9ea0bf8/SKILL.md",
       "repository": "gaixianggeng/mimi-remote",
       "stars": 121,
       "forks": 20,
-      "updatedAt": "2026-12-26T06:54:56Z",
+      "updatedAt": "2026-12-27T06:47:23Z",
       "score": 163
     },
     {
       "rank": 5,
       "title": "Codex-Canvas",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：mcp、automation、github、browser；skill 信号：skill.md、mcp、prompt；GitHub 175 stars",
+      "reason": "主题/能力命中：mcp、automation、github、browser；skill 信号：skill.md、mcp、prompt；GitHub 176 stars",
       "url": "https://github.com/Xiangyu-CAS/codex-canvas/blob/08521676fff4c46f535fff8da92f66f7049b3a3a/SKILL.md",
       "repository": "Xiangyu-CAS/codex-canvas",
-      "stars": 175,
+      "stars": 176,
       "forks": 22,
       "updatedAt": "2026-11-04T08:42:30Z",
-      "score": 161.6
+      "score": 161.7
     },
     {
       "rank": 6,
-      "title": "ecom-details-image Skill",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
-      "reason": "主题/能力命中：agent、writing、python、api；skill 信号：skill.md、prompt；GitHub 2194 stars；近期有更新",
-      "url": "https://github.com/liangdabiao/ecom-details-image/blob/fb502cca8d7bf06b8dd110be505986a24d4ebf0d/SKILL.md",
-      "repository": "liangdabiao/ecom-details-image",
-      "stars": 2194,
-      "forks": 286,
-      "updatedAt": "2026-11-27T00:15:10Z",
-      "score": 160.8
-    },
-    {
-      "rank": 7,
       "title": "Butterbase Skills",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：mcp、agent、workflow、github；skill 信号：skill.md、mcp；GitHub 537 stars",
@@ -86,6 +74,18 @@
       "forks": 42,
       "updatedAt": "2026-10-31T14:50:24Z",
       "score": 157.4
+    },
+    {
+      "rank": 7,
+      "title": "ecom-details-image Skill",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
+      "reason": "主题/能力命中：agent、writing、python、api；skill 信号：skill.md、prompt；GitHub 2211 stars",
+      "url": "https://github.com/liangdabiao/ecom-details-image/blob/fb502cca8d7bf06b8dd110be505986a24d4ebf0d/SKILL.md",
+      "repository": "liangdabiao/ecom-details-image",
+      "stars": 2211,
+      "forks": 287,
+      "updatedAt": "2026-11-27T00:15:10Z",
+      "score": 154.8
     },
     {
       "rank": 8,
@@ -101,27 +101,27 @@
     },
     {
       "rank": 9,
-      "title": "lintlang",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：mcp、agent、github；skill 信号：skill.md、mcp、prompt；GitHub 159 stars；近期有更新",
-      "url": "https://github.com/hermes-labs-ai/lintlang",
-      "repository": "hermes-labs-ai/lintlang",
-      "stars": 159,
-      "forks": 22,
-      "updatedAt": "2026-12-26T06:22:48Z",
-      "score": 154.6
+      "title": "agnix",
+      "summary": "agnix 可能是设计相关 MCP/工具集成，但当前公开信息不足，需要点开确认具体用途。",
+      "reason": "主题/能力命中：mcp、agent；skill 信号：skill.md、mcp；GitHub 533 stars；近期有更新",
+      "url": "https://github.com/agent-sh/agnix",
+      "repository": "agent-sh/agnix",
+      "stars": 533,
+      "forks": 39,
+      "updatedAt": "2026-12-27T04:10:21Z",
+      "score": 141.6
     },
     {
       "rank": 10,
-      "title": "ratchet",
-      "summary": "ratchet 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：agent；skill 信号：skill.md；GitHub 615 stars；近期有更新；近期新建仓库",
-      "url": "https://github.com/itsthecsguy/ratchet",
-      "repository": "itsthecsguy/ratchet",
-      "stars": 615,
-      "forks": 40,
-      "updatedAt": "2026-12-26T06:44:59Z",
-      "score": 136.2
+      "title": "academic-project-page-skill",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：agent、github、browser、research；skill 信号：skill.md、agent skill；GitHub 3 stars；近期有更新",
+      "url": "https://github.com/royh1122/academic-project-page-skill",
+      "repository": "royh1122/academic-project-page-skill",
+      "stars": 3,
+      "forks": 0,
+      "updatedAt": "2026-12-27T06:51:39Z",
+      "score": 133
     }
   ]
 }
