@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:54:03.023Z",
+  "generatedAt": "2026-12-30T07:38:31.707Z",
   "scope": "all",
   "lookbackDays": 30,
   "items": [
@@ -13,10 +13,22 @@
       "stars": 776,
       "forks": 43,
       "updatedAt": "2026-12-28T09:50:20Z",
-      "score": 184.9
+      "score": 180.9
     },
     {
       "rank": 2,
+      "title": "Butterbase",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、agent、github、notion；skill 信号：skill.md、mcp；GitHub 2707 stars；近期有更新",
+      "url": "https://github.com/butterbase-ai/butterbase/blob/0fe811b8d4acf495f34adc642f867f5441290a91/SKILL.md",
+      "repository": "butterbase-ai/butterbase",
+      "stars": 2707,
+      "forks": 162,
+      "updatedAt": "2026-12-30T00:19:06Z",
+      "score": 178.5
+    },
+    {
+      "rank": 3,
       "title": "Use grate with a coding agent",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：agent、workflow、github、presentation；skill 信号：skill.md、codex skill、agent skill；GitHub 307 stars；近期有更新",
@@ -28,7 +40,7 @@
       "score": 176.9
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "OMX Doctor",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于撰写、编辑或校对文档。",
       "reason": "主题/能力命中：agent、document、writing、design；skill 信号：skill.md、codex skill；GitHub 54 stars；近期有更新",
@@ -36,92 +48,80 @@
       "repository": "Tenon-Net/TenonAdmin",
       "stars": 54,
       "forks": 14,
-      "updatedAt": "2026-12-25T03:48:07Z",
-      "score": 169.4
+      "updatedAt": "2026-12-30T06:00:18Z",
+      "score": 173.4
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "天命 · 长篇小说协同创作系统",
+      "summary": "这是一个偏 Codex skill 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
+      "reason": "主题/能力命中：writing、security、python、api；skill 信号：skill.md、claude skill、prompt；GitHub 166 stars；近期有更新",
+      "url": "https://github.com/zy-zmc/tianming-skill/blob/64b8100d8a34a302504eec25d5afa7368c7bf6e5/SKILL.md",
+      "repository": "zy-zmc/tianming-skill",
+      "stars": 166,
+      "forks": 39,
+      "updatedAt": "2026-12-21T12:11:37Z",
+      "score": 168.4
+    },
+    {
+      "rank": 6,
+      "title": "DNA Memory — verified, local-first memory",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于检查安全风险、权限配置或代码安全问题。",
+      "reason": "主题/能力命中：mcp、agent、workflow、security；skill 信号：skill.md、mcp；GitHub 103 stars；近期有更新",
+      "url": "https://github.com/AIPMAndy/dna-memory/blob/d9cfad05996bf97704b19e77c9f575c5e8b59c1f/SKILL.md",
+      "repository": "AIPMAndy/dna-memory",
+      "stars": 103,
+      "forks": 22,
+      "updatedAt": "2026-12-29T04:19:08Z",
+      "score": 168.3
+    },
+    {
+      "rank": 7,
       "title": "/ad-skill",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：agent、github、writing、docs；skill 信号：skill.md、codex skill；GitHub 292 stars",
       "url": "https://github.com/CorridorTech/PoseCap/blob/626701bd6315727e791cdc9c1353830b9492d6ee/.claude/skills/ad-skill/SKILL.md",
       "repository": "CorridorTech/PoseCap",
       "stars": 292,
-      "forks": 23,
+      "forks": 24,
       "updatedAt": "2026-11-02T09:50:05Z",
-      "score": 163.2
-    },
-    {
-      "rank": 5,
-      "title": "Codex Skill Guide",
-      "summary": "这是一个偏 Codex skill 的 skill，主要用于辅助界面、体验、布局和视觉细节设计。",
-      "reason": "skill 信号：skill.md、codex skill、prompt；GitHub 56 stars；近期有更新",
-      "url": "https://github.com/ekino/docker-buildbox/blob/c452635755730de4f01b300e31c6d6e318953adb/reviewtools/skills/codex/SKILL.md",
-      "repository": "ekino/docker-buildbox",
-      "stars": 56,
-      "forks": 63,
-      "updatedAt": "2026-12-25T16:38:33Z",
-      "score": 157.3
-    },
-    {
-      "rank": 6,
-      "title": "shipyard",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于自动浏览网页、检查页面状态或执行浏览器操作。",
-      "reason": "主题/能力命中：agent、automation、browser；skill 信号：skill.md、agent skill；GitHub 9 stars；近期有更新",
-      "url": "https://github.com/Dipeshpal/shipyard",
-      "repository": "Dipeshpal/shipyard",
-      "stars": 9,
-      "forks": 1,
-      "updatedAt": "2026-12-29T07:41:36Z",
-      "score": 137.3
-    },
-    {
-      "rank": 7,
-      "title": "roblox-ai-baseplate",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
-      "reason": "主题/能力命中：agent、workflow、github、testing；skill 信号：codex skill、codex skills；近期有更新；近期新建仓库",
-      "url": "https://github.com/Lordgrimz/roblox-ai-baseplate",
-      "repository": "Lordgrimz/roblox-ai-baseplate",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-29T07:29:43Z",
-      "score": 131
+      "score": 163.3
     },
     {
       "rank": 8,
-      "title": "practical-agent-skills",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于检查安全风险、权限配置或代码安全问题。",
-      "reason": "主题/能力命中：agent、workflow、security、python；skill 信号：skill.md、prompt；近期有更新；近期新建仓库",
-      "url": "https://github.com/productdesignamir-creator/practical-agent-skills",
-      "repository": "productdesignamir-creator/practical-agent-skills",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-29T07:30:02Z",
-      "score": 119.8
+      "title": "安装与维护 Mimi Remote",
+      "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：agent、github、testing、security；skill 信号：skill.md；GitHub 121 stars；近期有更新",
+      "url": "https://github.com/gaixianggeng/mimi-remote/blob/245506223181a16be575deafd51007d734573842/SKILL.md",
+      "repository": "gaixianggeng/mimi-remote",
+      "stars": 121,
+      "forks": 20,
+      "updatedAt": "2026-12-30T02:11:36Z",
+      "score": 163
     },
     {
       "rank": 9,
-      "title": "pushengage-skills",
-      "summary": "pushengage skills 可能是设计相关 MCP/工具集成，但当前公开信息不足，需要点开确认具体用途。",
-      "reason": "主题/能力命中：mcp、agent；skill 信号：skill.md、agent skill、mcp；GitHub 4 stars；近期有更新",
-      "url": "https://github.com/awesomemotive/pushengage-skills",
-      "repository": "awesomemotive/pushengage-skills",
-      "stars": 4,
-      "forks": 0,
-      "updatedAt": "2026-12-29T07:46:50Z",
-      "score": 117.8
+      "title": "Codex-Canvas",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、automation、github、browser；skill 信号：skill.md、mcp、prompt；GitHub 176 stars",
+      "url": "https://github.com/Xiangyu-CAS/codex-canvas/blob/08521676fff4c46f535fff8da92f66f7049b3a3a/SKILL.md",
+      "repository": "Xiangyu-CAS/codex-canvas",
+      "stars": 176,
+      "forks": 23,
+      "updatedAt": "2026-11-04T08:42:30Z",
+      "score": 161.8
     },
     {
       "rank": 10,
-      "title": "harsh-sahu-creative-toolkit",
+      "title": "Codex Skill Guide",
       "summary": "这是一个偏 Codex skill 的 skill，主要用于辅助界面、体验、布局和视觉细节设计。",
-      "reason": "主题/能力命中：workflow；skill 信号：codex skill、codex skills；近期有更新；近期新建仓库",
-      "url": "https://github.com/harsh-techbuilder/harsh-sahu-creative-toolkit",
-      "repository": "harsh-techbuilder/harsh-sahu-creative-toolkit",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-29T07:53:39Z",
-      "score": 113
+      "reason": "skill 信号：skill.md、codex skill、prompt；GitHub 56 stars；近期有更新",
+      "url": "https://github.com/ekino/docker-buildbox/blob/4df0561cb3c1231bd975767dc3e5bbf0b49654b5/reviewtools/skills/codex/SKILL.md",
+      "repository": "ekino/docker-buildbox",
+      "stars": 56,
+      "forks": 63,
+      "updatedAt": "2026-12-29T10:17:09Z",
+      "score": 161.3
     }
   ]
 }
