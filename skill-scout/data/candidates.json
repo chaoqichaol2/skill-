@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:52:53.388Z",
+  "generatedAt": "2027-01-02T07:31:29.439Z",
   "scope": "all",
   "lookbackDays": 30,
   "items": [
@@ -7,10 +7,10 @@
       "rank": 1,
       "title": "天命 · 长篇小说协同创作系统",
       "summary": "这是一个偏 Codex skill 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
-      "reason": "主题/能力命中：writing、security、python、api；skill 信号：skill.md、claude skill、prompt；GitHub 168 stars；近期有更新",
+      "reason": "主题/能力命中：writing、security、python、api；skill 信号：skill.md、claude skill、prompt；GitHub 169 stars；近期有更新",
       "url": "https://github.com/zy-zmc/tianming-skill/blob/64b8100d8a34a302504eec25d5afa7368c7bf6e5/SKILL.md",
       "repository": "zy-zmc/tianming-skill",
-      "stars": 168,
+      "stars": 169,
       "forks": 39,
       "updatedAt": "2026-12-21T12:11:37Z",
       "score": 168.5
@@ -19,10 +19,10 @@
       "rank": 2,
       "title": "DNA Memory — verified, local-first memory",
       "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于检查安全风险、权限配置或代码安全问题。",
-      "reason": "主题/能力命中：mcp、agent、workflow、security；skill 信号：skill.md、mcp；GitHub 103 stars；近期有更新",
+      "reason": "主题/能力命中：mcp、agent、workflow、security；skill 信号：skill.md、mcp；GitHub 102 stars；近期有更新",
       "url": "https://github.com/AIPMAndy/dna-memory/blob/d9cfad05996bf97704b19e77c9f575c5e8b59c1f/SKILL.md",
       "repository": "AIPMAndy/dna-memory",
-      "stars": 103,
+      "stars": 102,
       "forks": 22,
       "updatedAt": "2026-12-29T04:19:08Z",
       "score": 168.3
@@ -32,11 +32,11 @@
       "title": "安装与维护 Mimi Remote",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
       "reason": "主题/能力命中：agent、github、testing、security；skill 信号：skill.md；GitHub 121 stars；近期有更新",
-      "url": "https://github.com/gaixianggeng/mimi-remote/blob/1c8632fabe06fea2ec3d1b9a96c3dc5139fa4f55/SKILL.md",
+      "url": "https://github.com/gaixianggeng/mimi-remote/blob/458cc1fa6e2c405bc1a6ed72ce710e946e93555b/SKILL.md",
       "repository": "gaixianggeng/mimi-remote",
       "stars": 121,
       "forks": 20,
-      "updatedAt": "2027-01-01T05:46:46Z",
+      "updatedAt": "2027-01-02T07:28:10Z",
       "score": 163
     },
     {
@@ -89,6 +89,18 @@
     },
     {
       "rank": 8,
+      "title": "awesome-skills",
+      "summary": "awesome skills 可能是设计相关 agent 工作流，但当前公开信息不足，需要点开确认具体用途。",
+      "reason": "主题/能力命中：agent；skill 信号：skill.md、agent skill；GitHub 118 stars；近期有更新",
+      "url": "https://github.com/Sagargupta16/awesome-skills",
+      "repository": "Sagargupta16/awesome-skills",
+      "stars": 118,
+      "forks": 127,
+      "updatedAt": "2027-01-02T05:08:25Z",
+      "score": 146.6
+    },
+    {
+      "rank": 9,
       "title": "awesome-claude-skills",
       "summary": "这是一个偏 agent 工作流 的 skill，主要用于做资料检索、信息汇总和研究简报。",
       "reason": "主题/能力命中：agent、research、writing、security；skill 信号：skill.md、claude skill、claude skills；GitHub 2 stars；近期有更新；近期新建仓库",
@@ -96,32 +108,20 @@
       "repository": "karthikrshet/awesome-claude-skills",
       "stars": 2,
       "forks": 5,
-      "updatedAt": "2027-01-01T07:31:48Z",
+      "updatedAt": "2027-01-02T05:23:17Z",
       "score": 142.5
     },
     {
-      "rank": 9,
-      "title": "tiara",
-      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于检查安全风险、权限配置或代码安全问题。",
-      "reason": "主题/能力命中：mcp、agent、security；skill 信号：skill.md、mcp、prompt；GitHub 16 stars；近期有更新；近期新建仓库",
-      "url": "https://github.com/OpenAgenticFlow/tiara",
-      "repository": "OpenAgenticFlow/tiara",
-      "stars": 16,
-      "forks": 0,
-      "updatedAt": "2027-01-01T07:28:32Z",
-      "score": 142.3
-    },
-    {
       "rank": 10,
-      "title": "coding-agent-skills",
-      "summary": "这是一个偏 agent 工作流 的 skill，主要用于写作、整理说明文档或生成内容草稿。",
-      "reason": "主题/能力命中：agent、workflow、writing、testing；skill 信号：skill.md、agent skill；GitHub 1 stars；近期有更新；近期新建仓库",
-      "url": "https://github.com/KazKozDev/coding-agent-skills",
-      "repository": "KazKozDev/coding-agent-skills",
-      "stars": 1,
-      "forks": 4,
-      "updatedAt": "2027-01-01T06:07:06Z",
-      "score": 139.6
+      "title": "pipefit",
+      "summary": "这是一个偏 MCP/工具集成 的 skill，主要用于处理 GitHub 仓库、PR、Issue 或 CI 工作流。",
+      "reason": "主题/能力命中：mcp、agent、github、security；skill 信号：skill.md、codex skill、codex skills；GitHub 2 stars；近期有更新；近期新建仓库",
+      "url": "https://github.com/xiaoyuzhou21/pipefit",
+      "repository": "xiaoyuzhou21/pipefit",
+      "stars": 2,
+      "forks": 1,
+      "updatedAt": "2027-01-02T06:50:28Z",
+      "score": 139.3
     }
   ]
 }
